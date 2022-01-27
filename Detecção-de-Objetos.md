@@ -4,7 +4,7 @@ A [API](https://github.com/tensorflow/models/tree/master/research/object_detecti
 
 - Utilizamos a versão TF2, cujo passo-a-passo de instalação encontra-se [aqui](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/tf2.md).
 - Os modelos pré-treinados encontram-se [aqui](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/tf2_detection_zoo.md).
-- Nosso script de treinamento: [ai/training/training.py](https://github.com/edgebr/huawei-smart-cities/blob/main/ai/training/training.py)
+- Nosso script de treinamento: [ai/training/training.py](https://github.com/edgebr/huawei-smart-cities-wiki/blob/main/ai/training/training.py)
 - CLI para treinamento: TODO
 - Configs: TODO
 
