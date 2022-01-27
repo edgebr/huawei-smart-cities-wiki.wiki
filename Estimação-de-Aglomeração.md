@@ -2,7 +2,7 @@
 A estimação da aglomeração no projeto é feita a partir de adaptações de um modelo criado e previamente treinado por Xiyang Liu em seu [github](https://github.com/xiyang1012/Local-Crowd-Counting). Assim, utiliza-se ele para extrair de uma imagem a quantidade de pessoas presentes nela e um mapa de contagem de pessoas, como mostra figura 1 e 2.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Aglomera%C3%A7%C3%A3o/agg.jpg?token=GHSAT0AAAAAABQHMH2AWP4EBLCGJUWCMMIGYPYFHUQ"   width="700"/>
+  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Aglomera%C3%A7%C3%A3o/agg.jpg"   width="700"/>
   <font size="2">
   <figcaption> <br/>Figura 1: Imagem com a contagem de pessoas.
   </figcaption>
@@ -10,7 +10,7 @@ A estimação da aglomeração no projeto é feita a partir de adaptações de u
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Aglomera%C3%A7%C3%A3o/lcm.jpg?token=GHSAT0AAAAAABQHMH2A7K3AOK24LJRYQ2ICYPYFICQ"  width="700"/> 
+  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Aglomera%C3%A7%C3%A3o/lcm.jpg"  width="700"/> 
   <font size="2">
   <figcaption> <br/>Figura 2: O mapa de contagem de pessoas relativo a imagem da Fig. 1.
   </figcaption>
@@ -25,7 +25,7 @@ O modelo proposto por Xiyang Liu utiliza um novo alvo de aprendizagem denominado
 Para a contagem utiliza-se uma estrutura de regressão que pode ser observada na figura 2.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Aglomera%C3%A7%C3%A3o/model.PNG?token=GHSAT0AAAAAABQHMH2AKDZVOLZ3H5IWB4CWYPYFINQ" width="700"/>
+  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Aglomera%C3%A7%C3%A3o/model.PNG" width="700"/>
   <font size="2">
   <figcaption> <br/>Figura 3: A visão geral do modelo de estimação de aglomeração.
   </figcaption>

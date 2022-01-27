@@ -2,7 +2,7 @@
 The huawei-smart-cities project creates an example scenario of Huawei technologies in smart cities. The [Atlas 500](https://github.com/edgebr/huawei-smart-cities-wiki/wiki/Atlas-500) and the [Huawei Cloud](https://github.com/edgebr/huawei-smart-cities-wiki/wiki/Huawei-Cloud) were used to develop a hybrid architecture, with processing done partially locally and partially in the cloud. Furthermore, to demonstrate how a web application could be combined with Huawei technologies, we created an example application that consumes the data processed by the cloud and the atlas. Huawei's cloud also hosted the sample application. 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Home/project.png?token=GHSAT0AAAAAABQHMH2B4TYV3GNTQAS7VTSIYP3ZY7A"   width="700"/>
+  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Home/project.png"   width="700"/>
   <font size="2">
   <figcaption> <br/>Figure 1: Infographic summarizing how the project works.
   </figcaption>

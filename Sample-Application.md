@@ -63,7 +63,7 @@ Detailing each of the components of this screen:
 - **No cameras registered**
   - When there are no cameras registered, the application displays a message indicating that there are no cameras registered by the user.
 <p align="center">
-  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/Cameras%20-%20No%20cameras%20logged%20in.png?token=GHSAT0AAAAAABOQMTDXA5JXSB35N2GNLL3YYPI233Q" />
+  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/Cameras%20-%20No%20cameras%20logged%20in.png" />
 </p>
 <p align="center"> 
   Figure 3: Camera carousel component when there is no camera registered 
@@ -72,7 +72,7 @@ Detailing each of the components of this screen:
 - **No images registered in the camera**
   - When there is a registered camera, but that camera has no images added, the application displays a message indicating that there is no image saved by the camera.
 <p align="center">
-  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/Cameras%20-%20No%20images%20logged%20in.png?token=GHSAT0AAAAAABOQMTDXWJM4KTWXXSTZRVB2YPI23LQ" />
+  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/Cameras%20-%20No%20images%20logged%20in.png" />
 </p>
 <p align="center"> 
   Figure 4: Camera carousel component when there are no images registered in the camera 
@@ -103,7 +103,7 @@ This screen focuses on displaying the images captured by the camera, as well as 
 - **Image Carousel with no images registered**
   - When there are no images registered, consequently, there are no detections registered, a component displays a message notifying you that this has happened.
 <p align="center">
-  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/Camera%20detail%20-%20No%20images%20logged%20in.png?token=GHSAT0AAAAAABOQMTDX5SR5YB5UHJTNQCE6YPI24RA" />
+  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/Camera%20detail%20-%20No%20images%20logged%20in.png" />
 </p>
 
 <p align="center"> 
@@ -118,7 +118,7 @@ This screen focuses on displaying the images captured by the camera, as well as 
 - **Display image with no heat map registered**
   - When there is no heat reading associated with the highlighted image by the carousel, a message is displayed indicating that no reading was found for that image
 <p align="center">
-  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/Camera%20detail%20-%20No%20heatmap%20logged%20in.png?token=GHSAT0AAAAAABOQMTDXUYISESWQEK6QRE3SYPI24XQ" />
+  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/Camera%20detail%20-%20No%20heatmap%20logged%20in.png" />
 </p>
 <p align="center"> 
   Figure 7: Heatmap image component when there is no heatmap associated with an image

@@ -4,7 +4,7 @@ A base de dados utilizada nesse projeto consiste em 39.853 imagens contendo 91.7
 Como dito anteriormente, a base é constituída de imagens que priorizam a presença de pessoas, capacetes e armas. As qualidades das imagens variam de acordo com o aparelho que as estava captando, mas seguem o padrão de serem capturadas por câmeras de vigilância, sendo essa uma característica obrigatória para imagem estar na base.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Base%20de%20Dados/graph_pt.png?token=GHSAT0AAAAAABOQMTDW35S3S2PXRWZ4UJCEYPZINMQ" width="700"/>
+  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Base%20de%20Dados/graph_pt.png" width="700"/>
 </p>
 <p align="center">
 Figura 1: Distribuição das classes dos objetos anotados
@@ -22,7 +22,7 @@ Figura 2: Cenários anotados que exibem as distinções entre os dados obtidas
 Uma consequência de se procurar itens manuseados por humanos em sua maioria é ter uma grande magnitude de entidades classificadas como pessoas. A base contém pessoas em diversas posições e ângulos, pois as câmeras estão dispostas em inúmeras posições e as pessoas em foco estão realizando diferentes ações num mesmo contexto. 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Base%20de%20Dados/s2_single.png?token=GHSAT0AAAAAABOQMTDXOYOZIZXJDRP5BYMEYPZIQ5A" />
+  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Base%20de%20Dados/s2_single.png" />
 </p>
 <p align="center">
 Figura 3: Exemplos de imagens contendo pessoas
@@ -31,7 +31,7 @@ Figura 3: Exemplos de imagens contendo pessoas
 Além do foco em indivíduos, a base também visa fortalecer o modelo de detecções de aglomerações, em outras palavras, mesmo que os indíviduos estejam amontoados de forma a não serem detectados como entidades singulares, o valor como reforço positivo para o modelo de aglomerações ainda faz com que a imagem não seja negativa para o projeto como um todo.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Base%20de%20Dados/s2%20_crowd.png?token=GHSAT0AAAAAABOQMTDWDVWGDIGOAZF3XYKIYPZIQUA" />
+  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Base%20de%20Dados/s2%20_crowd.png" />
 </p>
 <p align="center">
   Figura 4: Exemplos de imagens contendo pessoas aglomeradas
@@ -62,7 +62,7 @@ As armas detectadas pelo modelo variam em tamanhos e cores, porém, como na maio
 A montagem da base dos capacetes não é muito distinta da base de armas, no entanto, o que torna mais fácil a composição da detecção das entidades como capacetes é o seu formato. Os capacetes possuem um formato padronizado, logo, a sua detecção é facilitada, mesmo que contenham cores diferentes, numa paleta maior que a de armas.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Base%20de%20Dados/s4.png?token=GHSAT0AAAAAABOQMTDWG3HQTXU4QDTHAKBSYPZIRXQ" />
+  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Base%20de%20Dados/s4.png" />
 </p>
 <p align="center">
   Figura 7: Exemplos de imagens contendo capacetes
@@ -71,7 +71,7 @@ A montagem da base dos capacetes não é muito distinta da base de armas, no ent
 Mesmo em um estado em que o capacete está aberto, sua delimitação continua mais fácil do que uma arma que se assegura no fato de estar sendo manuseada, o que pode causar problemas em larga escala.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Base%20de%20Dados/s4_helmet.png?token=GHSAT0AAAAAABOQMTDXJ5VEL7PWIUJUNJTOYPZISAQ" />
+  <img src="https://raw.githubusercontent.com/edgebr/huawei-smart-cities-wiki/main/wiki_images/Base%20de%20Dados/s4_helmet.png" />
 </p>
 <p align="center">
   Figura 8: Exemplos de imagens contendo capacetes em evidência
