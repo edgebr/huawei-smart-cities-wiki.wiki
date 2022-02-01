@@ -3,7 +3,7 @@ Tensorflow's Object Detection [API](https://github.com/tensorflow/models/tree/ma
 
 - We use the TF2 version, whose installation step-by-step can be found [here](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/tf2.md).
 - Pre-trained models can be found [here](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/tf2_detection_zoo.md).
-- Our training script: [ai/training/tfod/main.py](https://github.com/edgebr/huawei-smart-cities/blob/main/ai/training/tfod/main.py).
+- Our training script: [ai/training/tfod/main.py](https://github.com/edgebr/huawei-smart-cities-wiki/blob/main/ai/training/tfod/main.py).
 - CLI for training: `python main.py.`
 
 
@@ -71,7 +71,7 @@ Unlike traditional object detection methods, there are no anchors or filtering o
 
 - Repository: https://github.com/facebookresearch/detr/
 - Pre-trained model: https://dl.fbaipublicfiles.com/detr/detr-r50-e632da11.pth
-- Our training script: [ai/training/detr/main.py](https://github.com/edgebr/huawei-smart-cities/blob/main/ai/training/detr/main.py)
+- Our training script: [ai/training/detr/main.py](https://github.com/edgebr/huawei-smart-cities-wiki/blob/main/ai/training/detr/main.py)
 - CLI -- training from scratch: `python main.py --dataset_file hsc --coco_path ../data/yolo --epochs 300 --lr=1e-4 --batch_size=1 --num_workers=4 --output_dir="outputs" --num_queries 30`
 - CLI -- fine tuning: `python main.py --dataset_file hsc --coco_path ../data/yolo --epochs 300 --lr=1e-4 --batch_size=1 --num_workers=4 --output_dir="outputs" --resume="detr-r50-e632da11.pth`
 
@@ -103,12 +103,12 @@ def build_hsc(image_set, args):
 Object detection with CenterNet models an object as a single point -- the center of its bounding box. Other properties, such as the object's size, are then regressed directly from the image's attributes at its central location.
 
 - Repository: https://github.com/xingyizhou/CenterNet
-- Training script: [ai/training/CenterNet/src/main.py](https://github.com/edgebr/huawei-smart-cities/blob/main/ai/training/CenterNet/src/main.py)
+- Training script: [ai/training/CenterNet/src/main.py](https://github.com/edgebr/huawei-smart-cities-wiki/blob/main/ai/training/CenterNet/src/main.py)
 - CLI: `python main.py ctdet --exp_id hsc --dataset hsc --batch_size 1 --lr 1.25e-4 --gpus 0 --debug 5 --val_intervals 1 --center_thresh 0.5 --scores_thresh 0.5`
 
 ### Configuration
 
-See [HSC dataset](https://github.com/edgebr/huawei-smart-cities/blob/main/ai/training/CenterNet/src/lib/data/dataset/hsc.py).
+See [HSC dataset](https://github.com/edgebr/huawei-smart-cities-wiki/blob/main/ai/training/CenterNet/src/lib/data/dataset/hsc.py).
 
 ## Faster RCNN
 
@@ -121,7 +121,7 @@ Faster RCNN comprises two-stage detectors, whose object detection happens after 
 
 # Configuration
 
-See scripts in [ai/training/frcnn](https://github.com/edgebr/huawei-smart-cities/tree/main/ai/training/frcnn).
+See scripts in [ai/training/frcnn](https://github.com/edgebr/huawei-smart-cities-wiki/tree/main/ai/training/frcnn).
 
 ## YOLO
 Models in the [YOLO](https://arxiv.org/abs/1506.02640) (You Only Look Once) family are part of the single-stage detector category. Meaning its detection and classification of objects is performed in just one "pass" through the network. Other popular detectors, also single-stage, are SSD (we used with TF OD) and RetinaNet.
@@ -143,4 +143,4 @@ Among the YOLO models, we evaluated two: YOLOv4 and YOLOv5. The first proved dif
 
 ### Configuration
 
-Check [hsc.yml](https://github.com/edgebr/huawei-smart-cities/blob/main/ai/training/data/hsc.yaml) and [YOLOv5 documentation](https://github.com/ultralytics/yolov5/wiki/Train-Custom-Data).
+Check [hsc.yml](https://github.com/edgebr/huawei-smart-cities-wiki/blob/main/ai/training/data/hsc.yaml) and [YOLOv5 documentation](https://github.com/ultralytics/yolov5/wiki/Train-Custom-Data).

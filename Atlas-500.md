@@ -4,9 +4,9 @@ The Ascend architecture does not run the models trained on traditional framework
 
 In the current context we have the following setup and execution flow:
 
-1. We have the YOLOv5 model trained (something like `weights.en`) -- see section [YOLOv5](https://github.com/edgebr/huawei-smart-cities/wiki/Detec%C3%A7%C3%A3o-de-Objetos#yolov5).
+1. We have the YOLOv5 model trained (something like `weights.en`) -- see section [YOLOv5](https://github.com/edgebr/huawei-smart-cities-wiki/wiki/Detec%C3%A7%C3%A3o-de-Objetos#yolov5).
 2. We convert `weights.en` to `weights.onnx` -- see next section.
-3. We then convert to `weights.om` via [ATC](https://github.com/edgebr/huawei-smart-cities/wiki/Atlas-500-(EN)#ascend-tool-compiler), which will be deployed to a Python application (via [pyACL](https://github.com/edgebr/huawei-smart-cities/wiki/Atlas-500-(EN)#pyacl)) inside a docker image.
+3. We then convert to `weights.om` via [ATC](https://github.com/edgebr/huawei-smart-cities-wiki/wiki/Atlas-500-(EN)#ascend-tool-compiler), which will be deployed to a Python application (via [pyACL](https://github.com/edgebr/huawei-smart-cities-wiki/wiki/Atlas-500-(EN)#pyacl)) inside a docker image.
 5. Finally, this image is uploaded to the Huawei Cloud and subsequently downloaded and run on the Atlas 500.
 
 ## PyTorch & ONNX
@@ -82,7 +82,7 @@ docker build -t hsc5g-a500 --build-arg NNRT_PKG=Ascend-cann-nnrt_20.3.0_linux-aa
 
 The relative Dockerfile is in this [other](https://github.com/edgebr/HuaweiAtlas/blob/main/Inference/Dockerfile) repository, as are the scripts. Note the use of the NNRT package. This package contains the libs needed for inference with Ascend310, such as ACLlib.
 
-To facilitate the deployment of the template in Atlas 500, we can upload the image to Huawei Cloud's Software Repository for Containers (SWR). See section [Huawei Cloud - SWR](https://github.com/edgebr/huawei-smart-cities/wiki/Huawei-Cloud-(EN-BR)#software-repository-for-container).
+To facilitate the deployment of the template in Atlas 500, we can upload the image to Huawei Cloud's Software Repository for Containers (SWR). See section [Huawei Cloud - SWR](https://github.com/edgebr/huawei-smart-cities-wiki/wiki/Huawei-Cloud-(EN-BR)#software-repository-for-container).
 
 The name of our Huawei Cloud image is: `swr.la-south-2.myhuaweicloud.com/huawei-smart-cities/a500`.
 

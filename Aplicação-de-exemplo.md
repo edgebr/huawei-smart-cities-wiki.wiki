@@ -18,7 +18,7 @@ O front-end para essa aplicação foi feito utilizando as seguintes tecnologias:
 
 ### 1. **Página inicial**
 
-![Página inicial](https://raw.githubusercontent.com/edgebr/huawei-smart-cities/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/P%C3%A1gina%20Inicial.png?token=GHSAT0AAAAAABQ4UOHSS4FBRK45B6CFLTPYYP32UPA)
+![Página inicial](https://raw.githubusercontent.com/edgebr/huawei-smart-cities/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/P%C3%A1gina%20Inicial.png)
 <p align="center"> 
   Figura 1: Tela de início
 </p>
@@ -46,7 +46,7 @@ Detalhando cada um dos componentes desta tela:
 
 ### 2. **Câmeras**
 
-![Câmeras](https://github.com/edgebr/huawei-smart-cities/blob/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/C%C3%A2meras.png?raw=true)
+![Câmeras](https://github.com/edgebr/huawei-smart-cities-wiki/blob/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/C%C3%A2meras.png?raw=true)
 <p align="center"> 
   Figura 2: Tela de exibição das câmeras
 </p>
@@ -61,7 +61,7 @@ Detalhando cada um dos componentes desta tela:
 - **Sem câmeras cadastradas**
   - Quando não há câmeras cadastradas, a aplicação apresenta uma mensagem indicando que não existe nenhuma câmera cadastrada pelo usuário.
 <p align="center">
-  <img src="https://github.com/edgebr/huawei-smart-cities/blob/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/C%C3%A2meras%20-%20Sem%20c%C3%A2meras%20cadastradas.png?raw=true" />
+  <img src="https://github.com/edgebr/huawei-smart-cities-wiki/blob/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/C%C3%A2meras%20-%20Sem%20c%C3%A2meras%20cadastradas.png?raw=true" />
 </p>
 <p align="center"> 
   Figura 3: Carousel de exibição das câmeras quando não há câmeras registradas
@@ -70,7 +70,7 @@ Detalhando cada um dos componentes desta tela:
 - **Sem imagens cadastradas na câmera**
   - Quando há câmera cadastrada, mas essa câmera não tem imagens adicionadas, a aplicação apresenta uma mensagem indicando que não existe nenhuma imagem salva pela câmera. 
 <p align="center">
-  <img src="https://github.com/edgebr/huawei-smart-cities/blob/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/C%C3%A2meras%20-%20Sem%20imagens%20cadastradas.png?raw=true" />
+  <img src="https://github.com/edgebr/huawei-smart-cities-wiki/blob/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/C%C3%A2meras%20-%20Sem%20imagens%20cadastradas.png?raw=true" />
 </p>
 <p align="center"> 
   Figura 4: Carousel de exibição das câmeras quando não há imagens cadastradas numa câmera
@@ -85,7 +85,7 @@ Detalhando cada um dos componentes desta tela:
 
 ### 3. **Detalhes da câmera**
 
-![Detalhes da câmera](https://github.com/edgebr/huawei-smart-cities/blob/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/Detalhes%20da%20c%C3%A2mera.png?raw=true)
+![Detalhes da câmera](https://github.com/edgebr/huawei-smart-cities-wiki/blob/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/Detalhes%20da%20c%C3%A2mera.png?raw=true)
 <p align="center"> 
   Figura 5: Tela de detalhes das câmeras
 </p>
@@ -100,7 +100,7 @@ Esta tela tem como foco exibir as imagens capturadas pela câmera, além da leit
 - **Carousel de imagens sem imagens cadastradas**
   - Quando não existem imagens cadastradas, consequentemente, não existem detecções cadastradas, um componente apresenta uma mensagem notificando o ocorrido.
 <p align="center">
-  <img src="https://github.com/edgebr/huawei-smart-cities/blob/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/Detalhes%20da%20c%C3%A2mera%20-%20Sem%20imagens%20cadastradas.png?raw=true" />
+  <img src="https://github.com/edgebr/huawei-smart-cities-wiki/blob/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/Detalhes%20da%20c%C3%A2mera%20-%20Sem%20imagens%20cadastradas.png?raw=true" />
 </p>
 <p align="center"> 
   Figura 6: Carousel de imagens quando não há imagens cadastradas
@@ -114,7 +114,7 @@ Esta tela tem como foco exibir as imagens capturadas pela câmera, além da leit
 - **Exibição de imagem sem leitura de calor cadastrada**
   - Quando não há nenhuma leitura de calor associada à imagem em destaque pelo carousel, uma mensagem é exibida indicando que não foi encontrada nenhuma leitura para aquela imagem
 <p align="center">
-  <img src="https://github.com/edgebr/huawei-smart-cities/blob/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/Detalhes%20da%20c%C3%A2mera%20-%20Sem%20mapa%20de%20calor%20cadastrado.png?raw=true" />
+  <img src="https://github.com/edgebr/huawei-smart-cities-wiki/blob/main/wiki_images/Front-end%20-%20Aplica%C3%A7%C3%A3o%20de%20Exemplo/Detalhes%20da%20c%C3%A2mera%20-%20Sem%20mapa%20de%20calor%20cadastrado.png?raw=true" />
 </p>
 <p align="center"> 
   Figura 7: Componente de exibição de mapa de calor quando não há nenhum mapa de calor registrado
