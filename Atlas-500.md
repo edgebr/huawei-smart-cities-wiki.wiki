@@ -2,17 +2,32 @@
 
 The Ascend architecture does not run the models trained on traditional frameworks, such as TensorFlow or PyTorch. You have to convert them to something compatible, which is the case with the Da Vinci Offline Model.
 
+In the current context we have the following setup and execution flow:
+
+1. We have the YOLOv5 model trained (something like `weights.en`) -- see section [YOLOv5](https://github.com/edgebr/huawei-smart-cities/wiki/Detec%C3%A7%C3%A3o-de-Objetos#yolov5).
+2. We convert `weights.en` to `weights.onnx` -- see next section.
+3. We then convert to `weights.om` via [ATC](https://github.com/edgebr/huawei-smart-cities/wiki/Atlas-500-(EN)#ascend-tool-compiler), which will be deployed to a Python application (via [pyACL](https://github.com/edgebr/huawei-smart-cities/wiki/Atlas-500-(EN)#pyacl)) inside a docker image.
+5. Finally, this image is uploaded to the Huawei Cloud and subsequently downloaded and run on the Atlas 500.
+
 ## PyTorch & ONNX
 
 In possession of the YOLOv5 repository and the trained model (something like **weights.pt**), we run the following command line to get the model in `.onnx` format
 
 ```
-python yolov5/export.py --weights path/to/weights.pt --batch 1 --include onnx --opset 11 --simplify
+python yolov5/export.py --weights path/to/weights.pt --imgsz 384 --batch 1 --include onnx --opset 11 --simplify --device 0
 ```
 
 In the end, if everything happens correctly, we should have a `weights.onnx`. Also, note that the opset (11) matters.
 
 ## Compute Architecture for Neural Networks (CANN)
+
+![CANN](https://download-hk.huawei.com/mdl/image/download?uuid=428ae3dd2c4b41d1ab5397ce23cc38e1)
+
+CANN is the hardware computing power base of the Ascend processors and ensures the execution of deep neural networks through its modules, such as Ascend CL, Graph Engine etc.
+
+Links
+- https://support.huawei.com/enterprise/br/doc/EDOC1100192470/7ebcb1b3/cann
+- https://e.huawei.com/br/products/cloud-computing-dc/atlas/cann
 
 ### Ascend Tool Compiler
 
@@ -26,30 +41,19 @@ In possession of the weights converted to `.onnx` (something like `weights.onnx`
 atc --input_shape="images:1,3,384,384" --check_report="network_analysis.report" --input_format="NCHW" --output="weights" --soc_version="Ascend310" --framework=5 --model="weights.onnx"
 ```
 
-
-![CANN](https://download-hk.huawei.com/mdl/image/download?uuid=428ae3dd2c4b41d1ab5397ce23cc38e1)
-
-CANN is the hardware computing power base of the Ascend processors and ensures the execution of deep neural networks through its modules, such as Ascend CL, Graph Engine etc.
-
-TODO: paths.
-
-Links
-- https://support.huawei.com/enterprise/br/doc/EDOC1100192470/7ebcb1b3/cann
-- https://e.huawei.com/br/products/cloud-computing-dc/atlas/cann
-
 - `input_shape` represents the name (**images**) and _shape_ (1, 3, 384, 384) of the input node of the network.
-  - The order of the values follows `input_format`, which is **batch_size**, **channels**, **height** and **width**.
-- `soc_version` represents the final archetype to which the model will be converted -- Ascend310, the neural processing unit (UPN) present in the Atlas 500.
+  - The order of the values follows `input_format`, which is **batch_size**, **channels**, **height** and **width**. The values here follow the parameters of the model trained and converted to `.onnx`.
+- `soc_version` represents the final architecture to which the model will be converted -- Ascend310, the neural processing unit (UPN) present in the Atlas 500.
 - `framework` represents the conversion output, which in this case is [ONNX](https://onnx.ai/).
-- model' represents the name of the file to convert.
-- output` represents the name of the output file. In the end, it will be `output_name.om`, where `.om` stands for `offline model`.
+- `model` represents the name of the file to convert.
+- `output` represents the name of the output file. In the end, it will be `output_name.om`, where `.om` stands for `offline model`.
 
 Links
 - https://support.huawei.com/enterprise/br/doc/EDOC1100192470/7d7ed5e8/atc-tool
 - https://support.huaweicloud.com/intl/en-us/instg-cli-cann/atlascli_03_0007.html
 - https://support.huaweicloud.com/intl/en-us/atctool-cann502alphaXinfer/atlasatc_16_0004.html
 
-## Model Implementation
+## Model Deployment
 
 ### PyACL
 
@@ -76,15 +80,21 @@ Creating the container with the inference scripts:
 docker build -t hsc5g-a500 --build-arg NNRT_PKG=Ascend-cann-nnrt_20.3.0_linux-aarch64.run .
 ```
 
-The relative Dockerfile is in this [https://github.com/edgebr/HuaweiAtlas/blob/main/Inference/Dockerfile](other) repository, as well as the scripts. Note the use of the NNRT package. This package contains the libs needed for inference with Ascend310, such as ACLlib.
+The relative Dockerfile is in this [other](https://github.com/edgebr/HuaweiAtlas/blob/main/Inference/Dockerfile) repository, as are the scripts. Note the use of the NNRT package. This package contains the libs needed for inference with Ascend310, such as ACLlib.
+
+To facilitate the deployment of the template in Atlas 500, we can upload the image to Huawei Cloud's Software Repository for Containers (SWR). See section [Huawei Cloud - SWR](https://github.com/edgebr/huawei-smart-cities/wiki/Huawei-Cloud-(EN-BR)#software-repository-for-container).
+
+The name of our Huawei Cloud image is: `swr.la-south-2.myhuaweicloud.com/huawei-smart-cities/a500`.
 
 #### Container execution
+
+After we download the containerized application image via `docker pull`, we can then run it:
 
 ```
 docker run --device=/dev/davinci0 --device=/dev/davinci_manager --device=/dev/hisi_hdc --device /dev/devmm_svm -v /usr/bin/vi:/usr/local/bin/vi -v /usr/local/bin/npu-smi:/usr/local/bin/npu-smi -v /home/data/miniD/driver/lib64:/home/data/miniD/driver/lib64 -it swr.la-south-2.myhuaweicloud.com/huawei-smart-cities/a500:latest
 ```
 
-where `latest` is the latest version of the image in SWR.
+where `latest` is the latest version of the image.
 
 Links
 - https://support.huaweicloud.com/intl/en-us/instg-container-image202/atlasdo_03_0007.html

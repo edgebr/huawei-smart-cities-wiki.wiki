@@ -6,7 +6,7 @@ In this project, three classes of objects were annotated:
 
 ## Collecting images
 We sought to find videos and images that contained the required objects, mainly in the context of security cameras.
-Thus, the images used in the project were collected from open-source datasets and videos found on the internet (Youtube, Twitter, Dailymotion, etc.). In the case of the videos, it was necessary to extract frames from each of them, and for that, we used a [python code](https://github.com/edgebr/huawei-smart-cities-wiki/blob/main/ai/scripts/process_dcssas.py).
+Thus, the images used in the project were collected from open-source datasets and videos found on the internet (Youtube, Twitter, Dailymotion, etc.). In the case of the videos, it was necessary to extract frames from each of them, and for that, we used a [python code](https://github.com/edgebr/huawei-smart-cities/blob/main/ai/scripts/process_dcssas.py).
 
 ### Datasets
 * [DCSASS Dataset](https://www.kaggle.com/mateohervas/dcsass-dataset)
