@@ -1,7 +1,7 @@
 ![Huawei](https://github.com/edgebr/huawei-smart-cities-wiki/blob/main/wiki_images/huawei_corp_logo_2018.png)
 
-# Welcome to the huawei-smart-cities wiki!
-The huawei-smart-cities project creates an example scenario of Huawei technologies in smart cities. The [Atlas 500](https://github.com/edgebr/huawei-smart-cities-wiki/wiki/Atlas-500) and the [Huawei Cloud](https://github.com/edgebr/huawei-smart-cities-wiki/wiki/Huawei-Cloud) were used to develop a hybrid architecture, with processing done partially locally and partially in the cloud. Furthermore, to demonstrate how a web application could be combined with Huawei technologies, we created an example application that consumes the data processed by the cloud and the atlas. Huawei's cloud also hosted the sample application. 
+# Welcome to the Huawei Smart Cities wiki!
+The Huawei Smart Cities project creates an example scenario of Huawei technologies in smart cities. The [Atlas 500](https://github.com/edgebr/huawei-smart-cities-wiki/wiki/Atlas-500) and the [Huawei Cloud](https://github.com/edgebr/huawei-smart-cities-wiki/wiki/Huawei-Cloud) were used to develop a hybrid architecture, with processing done partially locally and partially in the cloud. Furthermore, to demonstrate how a web application could be combined with Huawei technologies, we created an example application that consumes the data processed by the cloud and the atlas. Huawei's cloud also hosted the sample application. 
 
 <p align="center">
   <img src="https://github.com/edgebr/huawei-smart-cities-wiki/blob/main/wiki_images/Home/project.png"   width="700"/>
@@ -39,8 +39,8 @@ Here are the main topics that report the development process and describe how ea
 
 **Developed by [Bruno Georgevich](https://github.com/BrunoGeorgevich), [Warley Vital](https://github.com/vitalwarley), [John Davi](https://github.com/JohnQ00) e [Carlos Henrique](https://github.com/Carloshtda).**
 
-# Bem-vindo a wiki do huawei-smart-cities!
-O projeto huawei-smart-cities consiste na criação de um cenário de exemplo da utilização das tecnologias da Huawei no contexto de cidades inteligentes. Desta forma, foram utilizados o [Atlas 500](https://github.com/edgebr/huawei-smart-cities-wiki/wiki/Atlas-500-(PT-BR)) e a [Cloud da Huawei](https://github.com/edgebr/huawei-smart-cities-wiki/wiki/Huawei-Cloud-(PT-BR)), buscando o desenvolvimento de uma arquitetura híbrida, cujo processamento se faz parcialmente local e parcialmente na nuvem. Também foi criada uma aplicação exemplo que consome os dados processados pela cloud e pelo atlas, buscando demonstrar como uma aplicação web poderia ser combinada com as tecnologias da Huawei. A aplicação de exemplo também foi hospedada na cloud da Huawei.
+# Bem-vindo a wiki do Huawei Smart Cities!
+O projeto Huawei Smart Cities consiste na criação de um cenário de exemplo da utilização das tecnologias da Huawei no contexto de cidades inteligentes. Desta forma, foram utilizados o [Atlas 500](https://github.com/edgebr/huawei-smart-cities-wiki/wiki/Atlas-500-(PT-BR)) e a [Cloud da Huawei](https://github.com/edgebr/huawei-smart-cities-wiki/wiki/Huawei-Cloud-(PT-BR)), buscando o desenvolvimento de uma arquitetura híbrida, cujo processamento se faz parcialmente local e parcialmente na nuvem. Também foi criada uma aplicação exemplo que consome os dados processados pela cloud e pelo atlas, buscando demonstrar como uma aplicação web poderia ser combinada com as tecnologias da Huawei. A aplicação de exemplo também foi hospedada na cloud da Huawei.
 
 <p align="center">
   <img src="https://github.com/edgebr/huawei-smart-cities-wiki/blob/main/wiki_images/Home/projeto.png?raw=true"   width="700"/>
