@@ -4,8 +4,8 @@ The Ascend architecture does not run the models trained on traditional framework
 
 In the current context we have the following setup and execution flow:
 
-1. We have the YOLOv5 model trained (something like `weights.en`) -- see section [YOLOv5](https://github.com/edgebr/huawei-smart-cities-wiki/wiki/Detec%C3%A7%C3%A3o-de-Objetos#yolov5).
-2. We convert `weights.en` to `weights.onnx` -- see next section.
+1. We have the YOLOv5 model trained (something like `weights.pt`) -- see section [YOLOv5](https://github.com/edgebr/huawei-smart-cities-wiki/wiki/Detec%C3%A7%C3%A3o-de-Objetos#yolov5).
+2. We convert `weights.pt` to `weights.onnx` -- see next section.
 3. We then convert to `weights.om` via [ATC](https://github.com/edgebr/huawei-smart-cities-wiki/wiki/Atlas-500-(EN)#ascend-tool-compiler), which will be deployed to a Python application (via [pyACL](https://github.com/edgebr/huawei-smart-cities-wiki/wiki/Atlas-500-(EN)#pyacl)) inside a docker image.
 5. Finally, this image is uploaded to the Huawei Cloud and subsequently downloaded and run on the Atlas 500.
 
